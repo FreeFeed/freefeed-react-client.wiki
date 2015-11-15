@@ -67,11 +67,11 @@ Inactive form state:
 - After recall is confirmed:
   - The invitation record should be removed from the "Invited users" list.
   - Amount of available invitations for the User should be increased by 1, unless it is already at maximum.
-  - If the person, who was originally addressed with the invitation, tryes to register, the System should decline registration with clear explanation of the reason ("Sorry, but @{{username}} has recalled invitation.")
+  - If the person, who was originally addressed with the invitation, tries to register, the System should decline registration with clear explanation of the reason ("Sorry, but @{{username}} has recalled invitation.")
 
 **Invitation email**
 
-- After a User submits the invitation form the System should send an invitation email to specified address.
+- After a User submits, the invitation form the System should send an invitation email to specified address.
 - The email should contain:
   - A short information about the service.
   - Invitation sender name.
@@ -80,14 +80,16 @@ Inactive form state:
 
 **New user registration workflow**
 
+- Invitation link from the email should point to the registration form.
+- The form should contain:
+  - Email address field.
+  - User name field.
+  - Password field.
+- Due to the personalized nature of invitations, the System should already know new user email address. Email field should be already filled.
+- Email field should be read-only. The purpose of including this element to the form is to inform the user, that their email address was accepted, and will be associated with new account.
+- User name field should be validated on client side, according to FreeFeed username format rules.
+- Password field should facilitate the user to define a strong password.
+- The form could be submitted after all fields are filled with valid values.
+- After form is submitted, the System should create a new user account and redirect the user to their home page.
+
 ![Alt text](https://monosnap.com/file/8tZry5PrScxyjcAnEYTSpSBYIiPX1i.png)
-
-Guest perspective
-
-- Invitation code delivery
-- Registration workflow
-- Email confirmation is automatic
-
-
-Forgot password workflow
-
