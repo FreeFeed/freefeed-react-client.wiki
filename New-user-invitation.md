@@ -27,13 +27,18 @@ Presumable content and in-page position for the invitation section (for a genera
 
 **Invitation workflow**
 
-- "Invite" link from the sidebar should follow to the invitation form.
-- Invitation form should contain text input for the email address, and submit button.
+- "Invite" link in the sidebar section should follow to the invitation form.
+- Invitation form should be located on a separate page, and contain (1) text input for the email address, and (2) submit button.
 - After the user submit an email address, there should be and explicit notification, saying the invite was sent.
-- After sending an invite, the user should be possible to send another one, unless the limit is exceeded.
-- If the invites limit is exceeded, the form should go to inactive state.
+- The form should prevent accidental repeating submit by disabling submit button after first hit.
+- Form validation:
+  - Email should be well-formed ([expected behaviour example](http://jqueryvalidation.org/files/demo/)).
+  - Email should be not owned by an existing FreeFeed user, or someone who was already invited (in both cases the User should get clear notification, explaining why the invite can't be sent).
+- After sending an invite, the user should be able to send another one, unless the limit is exceeded.
+- If the limit is exceeded, the form should go to inactive state (the page should still be available).
 - Inactive form should inform user about the exceeded invitation limit.
-- Email should be validated on form submit ([expected behaviour example](http://jqueryvalidation.org/files/demo/)).
+
+Invitation form layout for normal and after-submit state:
 
 ![Alt text](https://monosnap.com/file/HFj7xD0ZCaZioNNmdsqWqq2UkPpGut.png)
 
@@ -68,3 +73,4 @@ Guest perspective
 
 
 Forgot password workflow
+
