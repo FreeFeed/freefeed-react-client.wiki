@@ -1,0 +1,3 @@
+Specifications:
+
+- [[New user invitation]]
