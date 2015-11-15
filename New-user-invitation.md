@@ -62,14 +62,25 @@ Inactive form state:
 
 **Recalling an invitation**
 
-- There should be an ability to recall sent invitation. It should be helpful when the email address was incorrect, or the user change their mind for some other reason.
+- There should be an ability to recall sent invitation. It should be helpful when the email address was incorrect, or the User change their mind for some other reason.
 - There should be confirmation prompt before the System accept recall request.
 - After recall is confirmed:
   - The invitation record should be removed from the "Invited users" list.
   - Amount of available invitations for the User should be increased by 1, unless it is already at maximum.
-  - If the person, who was originally addressed with the invitation, tryes to register, the System should decline registration with clear notification of the reason ("Sorry, but @{{username}} has recalled invitation.")
+  - If the person, who was originally addressed with the invitation, tryes to register, the System should decline registration with clear explanation of the reason ("Sorry, but @{{username}} has recalled invitation.")
+
+**Invitation email**
+
+- After a User submits the invitation form the System should send an invitation email to specified address.
+- The email should contain:
+  - A short information about the service.
+  - Invitation sender name.
+  - A personalized link to the registration form.
+- The link should include a unique code (e.g. GUID, or something longer), associated with new user email to secure it against leaking, and eliminate the need of email confirmation (the email is already confirmed if the user got the invitation link).
 
 **New user registration workflow**
+
+![Alt text](https://monosnap.com/file/8tZry5PrScxyjcAnEYTSpSBYIiPX1i.png)
 
 Guest perspective
 
