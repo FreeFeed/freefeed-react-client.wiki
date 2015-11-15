@@ -92,3 +92,7 @@ Inactive form state:
 - If a User tries to open the invitation link again after registration, the System should notify them that the invitation has been already used, and repeating registration is not allowed.
 
 ![Alt text](https://monosnap.com/file/I12dHtkwSnK043yNm3QaTEKfFLVcaM.png)
+
+--
+
+All images in PDF: https://drive.google.com/file/d/0B2xEgEPnmgLvUms1eXB6UEFmb1k/view?usp=sharing
