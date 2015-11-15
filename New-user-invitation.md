@@ -2,31 +2,28 @@
 
 **The Goal**
 
-Provide each existing user an ability to invite new people to join the service, using invitation codes.
+Provide each existing user an ability to invite new people to join the service.
 
 **High-level Requirements**
 
 - An existing User should be able to invite a new User to register an account.
-- A new User should be able to pass an automatic registration procedure, using an invitation code from existing User.
+- A new User should be able to pass an automatic registration procedure, using an invitation code (link) from existing User.
 - The System should periodically reset amount of available invitation codes for each User to a fixed number.
 - If a User didn't spent all invites during a period, overall amount should not grow over this fixed number.
-- The System should persist invitation codes as a User account property, to track invitations.
+- The System should track invitations.
 
 **User perspective**
 
-- Authenticated users should see a new a new section in the side bar.
+- Authenticated users should see a new section in the side bar.
 - This section should contain:
-  - A short text to inform users about availability to invite new people. It should be an excerpt from a detailed blog post, with "Read more" link to the original announcement.
+  - A short text telling about availability to invite new people (an excerpt from a detailed blog post, with "Read more" link to the original announcement).
   - A number of currently available invites.
-  - A number of used invites in the current period.
-  - An link to the invitation form.
+  - A link to the invitation form.
 - After feature launch, invitation section should be positioned on the top of the sidebar to acquire user attention. In a few days it should be moved to a permanent location, below Groups section.
 
-Presumable content and in-page position for the invitation section:
+Presumable content and in-page position for the invitation section (for a general idea of scale, there is a blue dotted rectangle, denoting desktop browser viewport for ~13" screen size):
 
 ![Alt text](https://monosnap.com/file/Kh0q6tMH6tpEz2Flz9SRscSCQIEF78.png)
-
-For general idea of scale, there is a blue dotted rectangle, denoting browser viewport for ~13" screen size.
 
 **Invitation workflow**
 
@@ -57,3 +54,17 @@ Inactive form state:
   - "Recall" link for the case if User change their mind.
 
 ![Alt text](https://monosnap.com/file/3kuOcg593vlXmSnklbXw2qeRdiUVER.png)
+
+**Recalling an invitation**
+
+
+**New user registration workflow**
+
+Guest perspective
+
+- Invitation code delivery
+- Registration workflow
+- Email confirmation is automatic
+
+
+Forgot password workflow
