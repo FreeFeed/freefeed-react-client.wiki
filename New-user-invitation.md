@@ -48,20 +48,26 @@ Inactive form state:
 
 **Invitations history**
 
-- After a User sends their first invite, "Invited users" section should appear on the invitation page (the section should not appear unless there are no sent invitations).
+- After a User send their first invite, "Invited users" section should appear below the invitation form (this section should not be visible while it's empty).
 - This section should display invitation records in chronological order.
 - Each record should contain the following fields:
   - Invitation date (short format; year should be displayed only if this is not the current year).
-  - Invited user email address.
+  - Email address.
   - Registration status (Pending or Registered).
-  - User name for registered users, linked to the personal feed.
+  - User name for registered ones (linked to the personal feed).
   - "Send again" link for not-accepted invitations.
-  - "Recall" link for the case if User change their mind.
+  - "Recall" link for the case when User change their mind.
 
 ![Alt text](https://monosnap.com/file/3kuOcg593vlXmSnklbXw2qeRdiUVER.png)
 
 **Recalling an invitation**
 
+- There should be an ability to recall sent invitation. It should be helpful when the email address was incorrect, or the user change their mind for some other reason.
+- There should be confirmation prompt before the System accept recall request.
+- After recall is confirmed:
+  - The invitation record should be removed from the "Invited users" list.
+  - Amount of available invitations for the User should be increased by 1, unless it is already at maximum.
+  - If the person, who was originally addressed with the invitation, tryes to register, the System should decline registration with clear notification of the reason ("Sorry, but @{{username}} has recalled invitation.")
 
 **New user registration workflow**
 
