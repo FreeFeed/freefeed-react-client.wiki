@@ -1,5 +1,3 @@
-**:construction: THIS IS A DRAFT. WORK IN PROGRESS.**
-
 **The Goal**
 
 Provide each existing user an ability to invite new people to join the service.
@@ -91,5 +89,6 @@ Inactive form state:
 - Password field should facilitate the user to define a strong password.
 - The form could be submitted after all fields are filled with valid values.
 - After form is submitted, the System should create a new user account and redirect the user to their home page.
+- If a User tries to open the invitation link again after registration, the System should notify them that the invitation has been already used, and repeating registration is not allowed.
 
-![Alt text](https://monosnap.com/file/8tZry5PrScxyjcAnEYTSpSBYIiPX1i.png)
+![Alt text](https://monosnap.com/file/I12dHtkwSnK043yNm3QaTEKfFLVcaM.png)
