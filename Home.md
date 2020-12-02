@@ -1,5 +1,6 @@
-Actual wiki for FreeFeed project is here: https://github.com/FreeFeed/freefeed-server/wiki/FreeFeed-Wiki
+Actual wiki for FreeFeed project is here: https://github.com/FreeFeed/freefeed-server/wiki
 
+***
 
 ***
 Old links (outdated):
